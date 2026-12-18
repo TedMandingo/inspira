@@ -1,0 +1,16 @@
+{
+  "name": "Inspira — A Living Map of Your Creative Universe",
+  "short_name": "Inspira",
+  "description": "Collect, map and revisit every creative spark — images, video, links and ideas in one continuous, living archive.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#041215",
+  "theme_color": "#5EFF90",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
